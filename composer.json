@@ -1,0 +1,25 @@
+{
+    "name": "ggscavazza/php-invoice-pdf-engine",
+    "description": "Commercial invoice calculator, tax validator, and printable HTML/PDF renderer in strict PHP 8.2+",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fuxi\\Invoice\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Fuxi\\Invoice\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
